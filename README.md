@@ -12,10 +12,6 @@ MySQL database** — only the application layer changed (PHP server-rendered pag
 Express JSON API plus a Vue single-page app). User passwords hashed by the PHP app
 (`$2y$` bcrypt) keep working, so existing accounts log in unchanged.
 
-> **Live demo:** https://cusp-ammonium-zipfile.ngrok-free.dev/
->
-> The demo runs behind a development tunnel and may be offline outside working hours.
-
 ![Landing page](screenshots/01-landing.png)
 
 ---
